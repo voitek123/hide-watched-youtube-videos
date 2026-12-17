@@ -1,3 +1,5 @@
+**THIS ADDON HAS BEEN DISCONTINUED AND IT'S FEATURES HAVE BEEN IMPROVED AND INCLUDED IN THE "YOUTUBE PLAYER IMPROVED" ADDON**
+
 # Hide watched Youtube videos
 
 A Firefox extension that automatically hides already-watched videos on YouTube creator channel pages.
